@@ -1,3 +1,5 @@
+StoredProcedures with examples using parameters[IN,OUT,INOUT] 
+    
 CREATE DATABASE companydb;
 
 USE companydb;
