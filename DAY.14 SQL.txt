@@ -1,3 +1,6 @@
+Queries and SubQueries part-1[single row,multirow(IN,ANY,ALL) and Nested Subqueries] Day-14
+
+
 USE PFS8;
 
 CREATE TABLE Customers (
