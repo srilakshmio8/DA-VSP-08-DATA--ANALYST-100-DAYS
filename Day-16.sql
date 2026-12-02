@@ -1,3 +1,4 @@
+Tcl Commands[COMMIT,ROLLBACK,SAVEPOINT]VIEWS(Creating,Altering,Dropping)views Day-16
 
 USE PFS8;
 SHOW TABLES;
