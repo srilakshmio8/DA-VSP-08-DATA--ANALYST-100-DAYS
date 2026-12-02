@@ -1,3 +1,5 @@
+Triggers examples with operations [BEFORE|AFTER][INSERT|UPDATE|DELETE]
+
 USE COMPANYDB;
 DROP TABLE EMPLOYEES;
 CREATE TABLE Employees (
